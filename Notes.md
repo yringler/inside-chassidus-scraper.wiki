@@ -6,3 +6,6 @@ In such a case, for now, associate any pdfs with all lessons.
 Problem: if one lesson is in 2 audio qualities.
 
 more standard: http://insidechassidus.org/maamarim/themed-maamarim/achdus-hashem/hemshech-rab-brachia-5643
+
+section with multiple links: http://insidechassidus.org/jewish-and-chassidic-calendar/tishrei/168-tishrei
+Maybe dont panic on it, than
