@@ -1,0 +1,8 @@
+For lessons
+As per http://insidechassidus.org/maamarim/maamarim-of-the-rebbe/text-based-concise-summary/1553-maamarim-5715, will have to rely on order when there are multiple lessons in one td.
+
+In such a case, for now, associate any pdfs with all lessons.
+
+Problem: if one lesson is in 2 audio qualities.
+
+more standard: http://insidechassidus.org/maamarim/themed-maamarim/achdus-hashem/hemshech-rab-brachia-5643
