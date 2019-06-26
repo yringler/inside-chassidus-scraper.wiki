@@ -11,3 +11,5 @@ more standard: http://insidechassidus.org/maamarim/themed-maamarim/achdus-hashem
 
 section with multiple links: http://insidechassidus.org/jewish-and-chassidic-calendar/tishrei/168-tishrei
 I'm not going to worry about this edge case, because that tanya is available under tanya also.
+
+Categorys with single (not table) class: http://insidechassidus.org/jewish-and-chassidic-calendar/tishrei/16-tishrei-yom-tov-holiday-series
