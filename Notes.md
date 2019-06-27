@@ -13,3 +13,6 @@ section with multiple links: http://insidechassidus.org/jewish-and-chassidic-cal
 I'm not going to worry about this edge case, because that tanya is available under tanya also.
 
 Categorys with single (not table) class: http://insidechassidus.org/jewish-and-chassidic-calendar/tishrei/16-tishrei-yom-tov-holiday-series
+
+Skipped:
+stories about Rebitzin Sheindel: section, with link in description and empty audio. http://insidechassidus.org/thought-and-history/23-lives-of-the-chabad-rebbeim
