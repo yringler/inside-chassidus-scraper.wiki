@@ -1,6 +1,10 @@
 The other site issues page aren't neccessarily such a big deal - content might be duplicated, but at least it's here.
 Here are issues of 404s, poor html, etc.
+
 Note that the issue with Hemshech Reb Berechai is from a scraper bug which has since been fixed.
+Also, https://insidechassidus.org/class/16018 is just poorly structured. A page with the same data, just with the standard structure is https://insidechassidus.org/sichos/288-toras-menachem/purim-5719
+
+Everything else are 404s.
 
 Broken: Missing<br>
 https://insidechassidus.org/sichos/288-toras-menachem/1509-mishpatim-12-shvat-5714<br>
