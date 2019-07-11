@@ -1,125 +1,127 @@
 The other site issues page aren't neccessarily such a big deal - content might be duplicated, but at least it's here.
 Here are issues of 404s, poor html, etc.
+Note that the issue with Hemshech Reb Berechai is from a scraper bug which has since been fixed.
 
 Broken: Missing<br>
 https://insidechassidus.org/sichos/288-toras-menachem/1509-mishpatim-12-shvat-5714<br>
-	(https://insidechassidus.org/jewish-and-chassidic-calendar/shvat/215-10-shvat/1330-complete-sichos-10-shvat)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/jewish-and-chassidic-calendar/shvat/215-10-shvat/1330-complete-sichos-10-shvat)<br>
 404<br>
 <br>
 https://insidechassidus.org/maamarim/222-select-maamarim-classes/1201-veatta-titzave-5752<br>
-	(https://insidechassidus.org/jewish-and-chassidic-calendar/adar)<br>
-	(https://insidechassidus.org/jewish-and-chassidic-calendar/adar/231-purim-katan/1513-maamarim-purim-katan)<br>
-	(https://insidechassidus.org/weekly-parsha/sefer-shemos/230-parshas-titazve/1106-maamarim-titzave)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/jewish-and-chassidic-calendar/adar)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/jewish-and-chassidic-calendar/adar/231-purim-katan/1513-maamarim-purim-katan)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/weekly-parsha/sefer-shemos/230-parshas-titazve/1106-maamarim-titzave)<br>
 404<br>
 <br>
 https://insidechassidus.org/sichos/254-complete-sichos/1258-19-kislev-likutei-sichos-vol-2-p-471-ff<br>
-	(https://insidechassidus.org/jewish-and-chassidic-calendar/kislev/200-19-20-kislev)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/jewish-and-chassidic-calendar/kislev/200-19-20-kislev)<br>
 404<br>
 <br>
 https://insidechassidus.org/sichos/288-toras-menachem/1629-19-kislev-5716<br>
-	(https://insidechassidus.org/jewish-and-chassidic-calendar/shvat/215-10-shvat/1330-complete-sichos-10-shvat)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/jewish-and-chassidic-calendar/shvat/215-10-shvat/1330-complete-sichos-10-shvat)<br>
 404<br>
 <br>
 https://insidechassidus.org/sichos/254-complete-sichos/1259-lkutei-sichos-vol-19-p-291-ff<br>
-	(https://insidechassidus.org/jewish-and-chassidic-calendar/tishrei/169-rosh-hashana/981-sichos-rosh-hashana)<br>
-	(https://insidechassidus.org/tefilla-prayer/sichos-on-teffilah/1384-likutei-sichos-on-tefilla)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/jewish-and-chassidic-calendar/tishrei/169-rosh-hashana/981-sichos-rosh-hashana)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/tefilla-prayer/sichos-on-teffilah/1384-likutei-sichos-on-tefilla)<br>
 404<br>
 <br>
 https://insidechassidus.org/sichos/288-toras-menachem/1518-vayakheil-5714<br>
-	(https://insidechassidus.org/weekly-parsha/sefer-shemos/236-parshas-vayakhel/1519-complete-sichos-on-parshas-vayakhel)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/weekly-parsha/sefer-shemos/236-parshas-vayakhel/1519-complete-sichos-on-parshas-vayakhel)<br>
 404<br>
 <br>
 https://insidechassidus.org/sichos/254-complete-sichos/1146-iyar-likutei-sichos-vol-32<br>
-	(https://insidechassidus.org/jewish-and-chassidic-calendar/iyar/98-iyar/1149-iyar)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/jewish-and-chassidic-calendar/iyar/98-iyar/1149-iyar)<br>
 404<br>
 <br>
 https://insidechassidus.org/sichos/288-toras-menachem/1334-10-shvay-5712<br>
-	(https://insidechassidus.org/jewish-and-chassidic-calendar/shvat/215-10-shvat/1330-complete-sichos-10-shvat)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/jewish-and-chassidic-calendar/shvat/215-10-shvat/1330-complete-sichos-10-shvat)<br>
 404<br>
 <br>
 https://insidechassidus.org/sichos/254-complete-sichos/1192-korach-likutei-sichos-vol-18-p-187-ff<br>
-	(https://insidechassidus.org/weekly-parsha/sefer-bamidbar/271-parshas-korach)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/weekly-parsha/sefer-bamidbar/271-parshas-korach)<br>
 404<br>
 <br>
 https://insidechassidus.org/sichos/254-complete-sichos/1250-nitzavim-lkutei-sichos-vol-9-p-184-ff<br>
-	(https://insidechassidus.org/weekly-parsha/sefer-devarim/166-parshas-nitzavim/1251-complete-sichos)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/weekly-parsha/sefer-devarim/166-parshas-nitzavim/1251-complete-sichos)<br>
 404<br>
 <br>
 https://insidechassidus.org/sichos/254-complete-likutei-sichos/1392-likutei-sichos-vol-35-page-127-ff<br>
-	(https://insidechassidus.org/tefilla-prayer/sichos-on-teffilah/1384-likutei-sichos-on-tefilla)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/tefilla-prayer/sichos-on-teffilah/1384-likutei-sichos-on-tefilla)<br>
 404<br>
 <br>
 https://insidechassidus.org/sichos/254-complete-sichos/1177-sivan-shavuos-vol-28-p-7-ff<br>
-	(https://insidechassidus.org/jewish-and-chassidic-calendar/sivan/266-shavuos/1356-complete-sichos-shavuos)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/jewish-and-chassidic-calendar/sivan/266-shavuos/1356-complete-sichos-shavuos)<br>
 404<br>
 <br>
 https://insidechassidus.org/maamarim/themed-maamarim/achdus-hashem/hemshech-rab-brachia-5643<br>
-	(https://insidechassidus.org/maamarim/themed-maamarim/achdus-hashem)<br>
-	(https://insidechassidus.org/maamarim/maamarim-of-the-rebbe-rashab)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/maamarim/themed-maamarim/achdus-hashem)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/maamarim/maamarim-of-the-rebbe-rashab)<br>
 <br>
 https://insidechassidus.org/class/16018<br>
-	(https://insidechassidus.org/jewish-and-chassidic-calendar/adar/86-purim/1103-purim-sichos)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/jewish-and-chassidic-calendar/adar/86-purim/1103-purim-sichos)<br>
 <br>
 <br>
 <br>
 Broken: Empty<br>
 https://insidechassidus.org/maamarim/222-select-maamarim-classes/1201-veatta-titzave-5752<br>
-	(https://insidechassidus.org/weekly-parsha/sefer-shemos/230-parshas-titazve/1106-maamarim-titzave)<br>
-	(https://insidechassidus.org/jewish-and-chassidic-calendar/adar)<br>
-	(https://insidechassidus.org/jewish-and-chassidic-calendar/adar/231-purim-katan/1513-maamarim-purim-katan)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/weekly-parsha/sefer-shemos/230-parshas-titazve/1106-maamarim-titzave)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/jewish-and-chassidic-calendar/adar)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/jewish-and-chassidic-calendar/adar/231-purim-katan/1513-maamarim-purim-katan)<br>
 404<br>
 <br>
 https://insidechassidus.org/sichos/288-toras-menachem/1518-vayakheil-5714<br>
-	(https://insidechassidus.org/weekly-parsha/sefer-shemos/236-parshas-vayakhel/1519-complete-sichos-on-parshas-vayakhel)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/weekly-parsha/sefer-shemos/236-parshas-vayakhel/1519-complete-sichos-on-parshas-vayakhel)<br>
 404<br>
 <br>
 https://insidechassidus.org/sichos/254-complete-sichos/1258-19-kislev-likutei-sichos-vol-2-p-471-ff<br>
-	(https://insidechassidus.org/jewish-and-chassidic-calendar/kislev/200-19-20-kislev)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/jewish-and-chassidic-calendar/kislev/200-19-20-kislev)<br>
 404<br>
 <br>
 https://insidechassidus.org/class/16018<br>
-	(https://insidechassidus.org/jewish-and-chassidic-calendar/adar/86-purim/1103-purim-sichos)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/jewish-and-chassidic-calendar/adar/86-purim/1103-purim-sichos)<br>
 <br>
 https://insidechassidus.org/sichos/254-complete-sichos/1259-lkutei-sichos-vol-19-p-291-ff<br>
-	(https://insidechassidus.org/jewish-and-chassidic-calendar/tishrei/169-rosh-hashana/981-sichos-rosh-hashana)<br>
-	(https://insidechassidus.org/tefilla-prayer/sichos-on-teffilah/1384-likutei-sichos-on-tefilla)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/jewish-and-chassidic-calendar/tishrei/169-rosh-hashana/981-sichos-rosh-hashana)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/tefilla-prayer/sichos-on-teffilah/1384-likutei-sichos-on-tefilla)<br>
 404<br>
 <br>
 https://insidechassidus.org/sichos/254-complete-sichos/1192-korach-likutei-sichos-vol-18-p-187-ff<br>
-	(https://insidechassidus.org/weekly-parsha/sefer-bamidbar/271-parshas-korach)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/weekly-parsha/sefer-bamidbar/271-parshas-korach)<br>
 404<br>
 <br>
 https://insidechassidus.org/sichos/254-complete-sichos/1177-sivan-shavuos-vol-28-p-7-ff<br>
-	(https://insidechassidus.org/jewish-and-chassidic-calendar/sivan/266-shavuos/1356-complete-sichos-shavuos)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/jewish-and-chassidic-calendar/sivan/266-shavuos/1356-complete-sichos-shavuos)<br>
 404<br>
 <br>
 https://insidechassidus.org/sichos/254-complete-sichos/1250-nitzavim-lkutei-sichos-vol-9-p-184-ff<br>
-	(https://insidechassidus.org/weekly-parsha/sefer-devarim/166-parshas-nitzavim/1251-complete-sichos)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/weekly-parsha/sefer-devarim/166-parshas-nitzavim/1251-complete-sichos)<br>
 404<br>
 <br>
 https://insidechassidus.org/sichos/288-toras-menachem/1509-mishpatim-12-shvat-5714<br>
-	(https://insidechassidus.org/jewish-and-chassidic-calendar/shvat/215-10-shvat/1330-complete-sichos-10-shvat)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/jewish-and-chassidic-calendar/shvat/215-10-shvat/1330-complete-sichos-10-shvat)<br>
 404<br>
 <br>
 https://insidechassidus.org/sichos/254-complete-likutei-sichos/1392-likutei-sichos-vol-35-page-127-ff<br>
-	(https://insidechassidus.org/tefilla-prayer/sichos-on-teffilah/1384-likutei-sichos-on-tefilla)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/tefilla-prayer/sichos-on-teffilah/1384-likutei-sichos-on-tefilla)<br>
 404<br>
 <br>
 https://insidechassidus.org/sichos/254-complete-sichos/1146-iyar-likutei-sichos-vol-32<br>
-	(https://insidechassidus.org/jewish-and-chassidic-calendar/iyar/98-iyar/1149-iyar)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/jewish-and-chassidic-calendar/iyar/98-iyar/1149-iyar)<br>
 404<br>
 <br>
 https://insidechassidus.org/sichos/288-toras-menachem/1334-10-shvay-5712<br>
-	(https://insidechassidus.org/jewish-and-chassidic-calendar/shvat/215-10-shvat/1330-complete-sichos-10-shvat)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/jewish-and-chassidic-calendar/shvat/215-10-shvat/1330-complete-sichos-10-shvat)<br>
 404<br>
 <br>
 https://insidechassidus.org/maamarim/themed-maamarim/achdus-hashem/hemshech-rab-brachia-5643<br>
-	(https://insidechassidus.org/maamarim/themed-maamarim/achdus-hashem)<br>
-	(https://insidechassidus.org/maamarim/maamarim-of-the-rebbe-rashab)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/maamarim/themed-maamarim/achdus-hashem)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/maamarim/maamarim-of-the-rebbe-rashab)<br>
 <br>
 https://insidechassidus.org/sichos/288-toras-menachem/1629-19-kislev-5716<br>
-	(https://insidechassidus.org/jewish-and-chassidic-calendar/shvat/215-10-shvat/1330-complete-sichos-10-shvat)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(https://insidechassidus.org/jewish-and-chassidic-calendar/shvat/215-10-shvat/1330-complete-sichos-10-shvat)<br>
 404<br>
 <br>
 PASS<br>
 ok  	github.com/yringler/inside-chassidus-scraper	275.322s<br>
+
