@@ -7,8 +7,6 @@ Also, https://insidechassidus.org/class/16018 is just poorly structured. A page 
 
 The empty is mostly  sections which have not yet had content added yet. Some of it is not structured properly (in the regular tables).
 
-Everything else are 404s.
-
 Broken: Missing<br>
 https://insidechassidus.org/maamarim/222-select-maamarim-classes/1201-veatta-titzave-5752<br>
 &nbsp;&nbsp;https://insidechassidus.org/jewish-and-chassidic-calendar/adar)<br>
