@@ -1,4 +1,4 @@
-The other site issues page aren't neccessarily such a big deal - content might be duplicated, but at least it's here.
+The other site issues page aren't neccessarily such a big deal - content might be duplicated, but at least it's there.
 Here are issues of 404s, poor html, etc.
 
 Note that the issue with Hemshech Reb Berechai is from a scraper bug which has since been fixed.
